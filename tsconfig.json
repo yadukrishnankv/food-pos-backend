@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2018",                /* Allows async/await */
+    "module": "commonjs",              /* Standard for Node.js */
+    "outDir": "./dist",                /* Where compiled files go */
+    "rootDir": "./src",                /* Where your code lives */
+    "strict": true,                    /* strict type checking */
+    "esModuleInterop": true,           /* Fixes import issues */
+    "skipLibCheck": true,              /* Skips checking node_modules types */
+    "forceConsistentCasingInFileNames": true
+  }
+}
